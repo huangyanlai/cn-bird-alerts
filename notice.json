@@ -9,7 +9,7 @@
     "force_update": false
   },
   "announcement": {
-    "id": "birdreport_tac_captcha_20261123",
+    "id": "birdreport_tac_captcha_20261203",
     "enabled": true,
     "title": "重要更新通知：观鸟记录中心人机验证升级",
     "message": "由于中国观鸟记录中心 (birdreport.cn) 近期升级了人机验证机制（新增滑块拼图验证），旧版本在刷新鸟讯、校验用户名或拉取记录时将无法完成验证并持续报错。\n\n请尽快升级至最新版本（v1.0.270）：新版已在应用内集成「请完成人机验证」滑块验证弹窗，并新增默认开启的个人报告增量同步与缓存复用开关，显著减少验证打扰。",
